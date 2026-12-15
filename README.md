@@ -7,7 +7,7 @@
 
 ## Portfolio artifact
 
-The completed Project Three Android Studio project is available in the repository as **`RoderickScott_Option1_ProjectThree_Final.zip`**. It includes the UI designed for Project Two and the functional code developed for Project Three.
+The completed Project Three Android Studio project is available in the repository as **`CS360 6-3.zip`**. It includes the UI designed for Project Two and the functional code developed for Project Three.
 
 ## Reflection
 
